@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@font-face{
+  font-family: fz1;
+  src: url('./assets/file1.woff2');
+}
+
+@font-face{
+  font-family: fz2;
+  src: url('./assets/file2.woff2');
+}
+
+@font-face{
+  font-family: fz3;
+  src: url('./assets/file3.woff2');
+}
+
+@font-face{
+  font-family: fz4;
+  src: url('./assets/file4.woff2');
+}
+
+html, body{
+  height: 100%;
+  width :100%;
+  background-color: black;
+}
+
+#page1-in{
+  position: relative;
+  perspective: 1000px;
+}
+
+#section2{
+  position: relative;
+  perspective: 2000px;
+}
+
+#section22{
+  position: relative;
+  perspective: 2000px;
+}
+
+#tiltDiv{
+  /* background-color: rebeccapurple; */
+  width: fit-content;
+  transform: rotateX('180deg') rotateY('380deg');
+}
+
+ #rotateText{
+  transform-origin: 100% 70%;
+} 
+ #rotateTextPAGE5{
+  transform-origin: 100% 70%;
+} 
+
+
+
+
+#bgimg{
+  background-image: url(/src/assets/M1.avif);
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow: hidden;
+
+  /* background-repeat: no-repeat; */
+}
+
+
+#bgimg1{
+  background-image: url(/src/assets/A1.avif);
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow: hidden;
+
+  /* background-repeat: no-repeat; */
+}
